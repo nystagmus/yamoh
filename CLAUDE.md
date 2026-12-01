@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-Yamoh is a C#/.NET console application that automates the creation of poster overlays for Plex media managed by [Maintainerr](https://github.com/jorenn92/Maintainerr). It manages image assets on disk in a directory structure compatible with [Kometa](https://github.com/Kometa-Team/Kometa).
+Yamoh is a C#/.NET console application that automates the creation of poster overlays for Plex media managed by [Maintainerr](https://github.com/Maintainerr/Maintainerr). It manages image assets on disk in a directory structure compatible with [Kometa](https://github.com/Kometa-Team/Kometa).
 
 ## Build & Run Commands
 

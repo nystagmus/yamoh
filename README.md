@@ -6,7 +6,7 @@
 
 # What is Yamoh?
 
-Yamoh is a C#/.NET 9+ console application that automates the creation of highly configurable poster overlays for Plex media collections managed by [Maintainerr](https://github.com/jorenn92/Maintainerr).
+Yamoh is a C#/.NET 9+ console application that automates the creation of highly configurable poster overlays for Plex media collections managed by [Maintainerr](https://github.com/Maintainerr/Maintainerr).
 
 >[!Important]
 > **Inspiration:**
